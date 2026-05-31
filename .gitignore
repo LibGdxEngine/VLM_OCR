@@ -1,0 +1,142 @@
+# ==============================================================
+# Secrets & environment
+# ==============================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+*.secret
+
+# ==============================================================
+# Python / Django  (apps/backend)
+# ==============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+.installed.cfg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Testing / coverage / lint & type caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.cache/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+htmlcov/
+nosetests.xml
+
+# Django
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.sqlite3
+/apps/backend/staticfiles/
+/apps/backend/media/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# ==============================================================
+# Node / Next.js  (apps/frontend)
+# ==============================================================
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+.eslintcache
+
+# JS package-manager debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==============================================================
+# Runtime / user-generated data
+# (keep the folder skeleton via .gitkeep, ignore the contents)
+# ==============================================================
+/data/**
+!/data/**/
+!/data/**/.gitkeep
+
+# ==============================================================
+# Docker
+# ==============================================================
+docker-compose.override.yml
+
+# ==============================================================
+# Logs & process files
+# ==============================================================
+logs/
+*.log
+nohup.out
+*.pid
+*.pid.lock
+*.seed
+
+# ==============================================================
+# oh-my-claudecode local agent state (not part of the project)
+# ==============================================================
+.omc/
+
+# ==============================================================
+# Editors & OS cruft
+# ==============================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# ==============================================================
+# Misc
+# ==============================================================
+*.bak
+*.tmp
+*.orig
